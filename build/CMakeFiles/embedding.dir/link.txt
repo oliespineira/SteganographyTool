@@ -1,0 +1,2 @@
+/usr/bin/ar qc libembedding.a CMakeFiles/embedding.dir/embedding.c.o
+/usr/bin/ranlib libembedding.a

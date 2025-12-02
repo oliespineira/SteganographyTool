@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "stdlib.h": "c",
+        "embedding.h": "c",
+        "stb_image_write.h": "c"
+    }
+}
