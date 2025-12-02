@@ -1,5 +1,6 @@
 /Users/oliviaespineiraflores/Desktop/FinalSteg/build/CMakeFiles/embedding.dir
 /Users/oliviaespineiraflores/Desktop/FinalSteg/build/CMakeFiles/encryption.dir
+/Users/oliviaespineiraflores/Desktop/FinalSteg/build/CMakeFiles/image_analysis.dir
 /Users/oliviaespineiraflores/Desktop/FinalSteg/build/CMakeFiles/main.dir
 /Users/oliviaespineiraflores/Desktop/FinalSteg/build/CMakeFiles/edit_cache.dir
 /Users/oliviaespineiraflores/Desktop/FinalSteg/build/CMakeFiles/rebuild_cache.dir

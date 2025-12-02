@@ -50,5 +50,6 @@ set(CMAKE_MAKEFILE_PRODUCTS
 set(CMAKE_DEPEND_INFO_FILES
   "CMakeFiles/embedding.dir/DependInfo.cmake"
   "CMakeFiles/encryption.dir/DependInfo.cmake"
+  "CMakeFiles/image_analysis.dir/DependInfo.cmake"
   "CMakeFiles/main.dir/DependInfo.cmake"
   )

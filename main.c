@@ -5,99 +5,104 @@
 #include "stb_image.h"
 #include "stb_image_write.h"
 
-
-
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 #include <stdint.h>
 
 #include "encryption.h"
+#include "image_analysis.h"
 #include "embedding.h"
 
 int main(void) {
-   
-    printf("LSB STEGANOGRAPHY:\n");
-   
 
-    /* here we're using hardcoded input values for testing 
-    input image = image into which message is embedded
-    output image = stego image written to disk
-    message = plaintext to hide
-    key = XOR key for encryption/decryption
-    */
+    printf("║LSB STEGANOGRAPHY:\n");
 
+
+    // Hardcoded test values
     const char *input_image = "input.png";
-    const char *output_image = "output.png";
-    const char *message = "This is a secret message hidden in the image!";
+    const char *output_image = "output_stage2.png";
+    const char *message = "This is a secret message hidden only in low-contrast regions!";
     const char *key = "mysecretkey123";
 
-    printf("Encoding\n");
+    printf("ENCODING:\n");
     printf("Input image: %s\n", input_image);
     printf("Message: \"%s\"\n", message);
     printf("Key: %s\n\n", key);
 
     // Load image
     int width, height, channels;
-    /*
-        stbi_load:
-        Loads image pixels as uint8_t array (row-major, tightly packed).
-        The last argument (3) forces RGB output (3 channels).
-    */
     uint8_t *image = stbi_load(input_image, &width, &height, &channels, 3);
     if (!image) {
         printf("Failed to load image: %s\n", input_image);
         printf("   Make sure the file exists and is a valid PNG/JPG\n");
         return 1;
     }
-    channels = 3; // Force RGB and not different
+    channels = 3;
 
-    printf("The image was loaded: %dx%d with %d channels\n", width, height, channels);
+    printf("✓ Loaded image: %dx%d with %d channels\n", width, height, channels);
 
     // Encrypt message
     uint8_t *encrypted = NULL;
     size_t enc_len = encrypt_message(message, key, &encrypted);
     if (enc_len == 0 || !encrypted) {
-        printf("Encryption failed\n"); //here we handle error
+        printf("Encryption failed\n");
         stbi_image_free(image);
         return 1;
     }
-    printf("Encrypted message (%zu bytes)\n", enc_len);
+    printf("✓ Encrypted message (%zu bytes)\n\n", enc_len);
 
-    /* Check if we have enough space
-
-    total_size = header (4 bytes) + encrypted message
-    bits_needed = number of bits to embed into the LSB plane
-    bits_available = #pixels * channels
-    */
-    size_t total_size = 4 + enc_len;
-    int bits_needed = (int)(total_size * 8);
-    int bits_available = width * height * channels;
-
-    printf("Capacity: %d bits available, %d bits needed\n", 
-           bits_available, bits_needed);
-
-    if (bits_available < bits_needed) {
-        printf("The image too small for the provided message. Need larger image\n");
+    // Find low-contrast regions
+    printf("Analyzing image for low-contrast regions...\n");
+    bool *mask = find_low_contrast_regions(image, width, height, channels);
+    if (!mask) {
+        printf("Image analysis failed\n");
         free(encrypted);
         stbi_image_free(image);
         return 1;
     }
+    printf("✓ Image analysis complete\n\n");
 
-    // Embed message (no mask in Stage 1)
-    embed_message(image, width, height, channels, encrypted, enc_len);
+    // Count available bits in masked regions
+    int mask_pixels = 0;
+    for (int i = 0; i < width * height; i++) {
+        if (mask[i]) mask_pixels++;
+    }
+
+    size_t total_size = 4 + enc_len;
+    int bits_needed = (int)(total_size * 8);
+    int bits_available = mask_pixels * 3; // 3 channels
+
+    printf("Embedding capacity check:\n");
+    printf("  Available: %d bits (in %d pixels)\n", bits_available, mask_pixels);
+    printf("  Needed:    %d bits\n", bits_needed);
+
+    if (bits_available < bits_needed) {
+        printf("Not enough low-contrast regions! Need larger image or shorter message\n");
+        free(encrypted);
+        free(mask);
+        stbi_image_free(image);
+        return 1;
+    }
+    printf("Sufficient capacity (%.1f%% used)\n\n", 
+           (100.0f * bits_needed) / bits_available);
+
+    // Embed message
+    embed_message(image, width, height, channels, encrypted, enc_len, mask);
 
     // Save encoded image
     if (!stbi_write_png(output_image, width, height, channels,
                         image, width * channels)) {
         printf("Failed to write output image\n");
         free(encrypted);
+        free(mask);
         stbi_image_free(image);
         return 1;
     }
 
-    printf("Saved encoded image: %s\n\n", output_image);
+    printf("✓ Saved encoded image: %s\n\n", output_image);
     free(encrypted);
+    free(mask);
     stbi_image_free(image);
 
 
@@ -108,7 +113,7 @@ int main(void) {
     printf("Input image: %s\n", output_image);
     printf("Key: %s\n\n", key);
 
-    // Load generated stego image
+    // Load stego image
     image = stbi_load(output_image, &width, &height, &channels, 3);
     if (!image) {
         printf("Failed to load encoded image: %s\n", output_image);
@@ -116,15 +121,27 @@ int main(void) {
     }
     channels = 3;
 
-    printf("Loaded encoded image: %dx%d\n", width, height);
+    printf("✓ Loaded encoded image: %dx%d\n", width, height);
 
-    // Extract message 
+    // Recompute mask from stego image
+    // (LSB changes don't significantly affect low-contrast detection)
+    printf("Recomputing low-contrast mask...\n");
+    mask = find_low_contrast_regions(image, width, height, channels);
+    if (!mask) {
+        printf("Failed to recompute mask\n");
+        stbi_image_free(image);
+        return 1;
+    }
+    printf("Mask recomputed\n\n");
+
+    // Extract message
     uint8_t *extracted_encrypted = NULL;
     size_t extracted_len = extract_message(image, width, height, channels,
-                                           &extracted_encrypted);
+                                           mask, &extracted_encrypted);
 
     if (extracted_len == 0) {
-        printf("Failed to extract message\n");
+        printf(" Failed to extract message\n");
+        free(mask);
         stbi_image_free(image);
         return 1;
     }
@@ -134,6 +151,7 @@ int main(void) {
     if (!decrypted) {
         printf("Decryption failed\n");
         free(extracted_encrypted);
+        free(mask);
         stbi_image_free(image);
         return 1;
     }
@@ -143,16 +161,18 @@ int main(void) {
 
     // Verify message matches
     if (strcmp(decrypted, message) == 0) {
-        printf("Nice, the messages match\n");
+        printf(" Messages match \n");
     } else {
-        printf("Recorcholis, Decoded message differs from original.\n");
+        printf("WARNING: Decoded message differs from original\n");
     }
 
     // Cleanup
     free(extracted_encrypted);
     free(decrypted);
+    free(mask);
     stbi_image_free(image);
 
-    printf("\n✓ Stage 1 complete.\n");
+    printf("\n✓ Stage 2 complete.\n");
+    printf("Next step: Stage 3 will add multithreading and interactive UI\n");
     return 0;
 }

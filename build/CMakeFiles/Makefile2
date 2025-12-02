@@ -65,12 +65,14 @@ CMAKE_BINARY_DIR = /Users/oliviaespineiraflores/Desktop/FinalSteg/build
 # The main recursive "all" target.
 all: CMakeFiles/embedding.dir/all
 all: CMakeFiles/encryption.dir/all
+all: CMakeFiles/image_analysis.dir/all
 all: CMakeFiles/main.dir/all
 .PHONY : all
 
 # The main recursive "codegen" target.
 codegen: CMakeFiles/embedding.dir/codegen
 codegen: CMakeFiles/encryption.dir/codegen
+codegen: CMakeFiles/image_analysis.dir/codegen
 codegen: CMakeFiles/main.dir/codegen
 .PHONY : codegen
 
@@ -81,6 +83,7 @@ preinstall:
 # The main recursive "clean" target.
 clean: CMakeFiles/embedding.dir/clean
 clean: CMakeFiles/encryption.dir/clean
+clean: CMakeFiles/image_analysis.dir/clean
 clean: CMakeFiles/main.dir/clean
 .PHONY : clean
 
@@ -149,19 +152,52 @@ CMakeFiles/encryption.dir/clean:
 .PHONY : CMakeFiles/encryption.dir/clean
 
 #=============================================================================
+# Target rules for target CMakeFiles/image_analysis.dir
+
+# All Build rule for target.
+CMakeFiles/image_analysis.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/image_analysis.dir/build.make CMakeFiles/image_analysis.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/image_analysis.dir/build.make CMakeFiles/image_analysis.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/oliviaespineiraflores/Desktop/FinalSteg/build/CMakeFiles --progress-num=5,6 "Built target image_analysis"
+.PHONY : CMakeFiles/image_analysis.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/image_analysis.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/oliviaespineiraflores/Desktop/FinalSteg/build/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/image_analysis.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/oliviaespineiraflores/Desktop/FinalSteg/build/CMakeFiles 0
+.PHONY : CMakeFiles/image_analysis.dir/rule
+
+# Convenience name for target.
+image_analysis: CMakeFiles/image_analysis.dir/rule
+.PHONY : image_analysis
+
+# codegen rule for target.
+CMakeFiles/image_analysis.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/image_analysis.dir/build.make CMakeFiles/image_analysis.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/oliviaespineiraflores/Desktop/FinalSteg/build/CMakeFiles --progress-num=5,6 "Finished codegen for target image_analysis"
+.PHONY : CMakeFiles/image_analysis.dir/codegen
+
+# clean rule for target.
+CMakeFiles/image_analysis.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/image_analysis.dir/build.make CMakeFiles/image_analysis.dir/clean
+.PHONY : CMakeFiles/image_analysis.dir/clean
+
+#=============================================================================
 # Target rules for target CMakeFiles/main.dir
 
 # All Build rule for target.
 CMakeFiles/main.dir/all: CMakeFiles/embedding.dir/all
 CMakeFiles/main.dir/all: CMakeFiles/encryption.dir/all
+CMakeFiles/main.dir/all: CMakeFiles/image_analysis.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/oliviaespineiraflores/Desktop/FinalSteg/build/CMakeFiles --progress-num=5,6 "Built target main"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/oliviaespineiraflores/Desktop/FinalSteg/build/CMakeFiles --progress-num=7,8 "Built target main"
 .PHONY : CMakeFiles/main.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/main.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/oliviaespineiraflores/Desktop/FinalSteg/build/CMakeFiles 6
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/oliviaespineiraflores/Desktop/FinalSteg/build/CMakeFiles 8
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/main.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /Users/oliviaespineiraflores/Desktop/FinalSteg/build/CMakeFiles 0
 .PHONY : CMakeFiles/main.dir/rule
@@ -173,7 +209,7 @@ main: CMakeFiles/main.dir/rule
 # codegen rule for target.
 CMakeFiles/main.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/oliviaespineiraflores/Desktop/FinalSteg/build/CMakeFiles --progress-num=5,6 "Finished codegen for target main"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/oliviaespineiraflores/Desktop/FinalSteg/build/CMakeFiles --progress-num=7,8 "Finished codegen for target main"
 .PHONY : CMakeFiles/main.dir/codegen
 
 # clean rule for target.

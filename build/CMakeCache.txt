@@ -131,7 +131,7 @@ CMAKE_PROJECT_DESCRIPTION:STATIC=
 CMAKE_PROJECT_HOMEPAGE_URL:STATIC=
 
 //Value Computed by CMake
-CMAKE_PROJECT_NAME:STATIC=SteganographyTool
+CMAKE_PROJECT_NAME:STATIC=SteganographyTool_Stage2
 
 //Value Computed by CMake
 CMAKE_PROJECT_VERSION:STATIC=
@@ -221,6 +221,15 @@ SteganographyTool_IS_TOP_LEVEL:STATIC=ON
 
 //Value Computed by CMake
 SteganographyTool_SOURCE_DIR:STATIC=/Users/oliviaespineiraflores/Desktop/FinalSteg
+
+//Value Computed by CMake
+SteganographyTool_Stage2_BINARY_DIR:STATIC=/Users/oliviaespineiraflores/Desktop/FinalSteg/build
+
+//Value Computed by CMake
+SteganographyTool_Stage2_IS_TOP_LEVEL:STATIC=ON
+
+//Value Computed by CMake
+SteganographyTool_Stage2_SOURCE_DIR:STATIC=/Users/oliviaespineiraflores/Desktop/FinalSteg
 
 
 ########################

@@ -122,4 +122,6 @@ CMakeFiles/main.dir/main.c.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_static_assert.h \
   /Users/oliviaespineiraflores/Desktop/FinalSteg/stb_image_write.h \
   /Users/oliviaespineiraflores/Desktop/FinalSteg/encryption.h \
+  /Users/oliviaespineiraflores/Desktop/FinalSteg/image_analysis.h \
+  /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stdbool.h \
   /Users/oliviaespineiraflores/Desktop/FinalSteg/embedding.h

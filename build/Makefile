@@ -143,6 +143,19 @@ encryption/fast:
 .PHONY : encryption/fast
 
 #=============================================================================
+# Target rules for targets named image_analysis
+
+# Build rule for target.
+image_analysis: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 image_analysis
+.PHONY : image_analysis
+
+# fast build rule for target.
+image_analysis/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/image_analysis.dir/build.make CMakeFiles/image_analysis.dir/build
+.PHONY : image_analysis/fast
+
+#=============================================================================
 # Target rules for targets named main
 
 # Build rule for target.
@@ -203,6 +216,30 @@ encryption.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/encryption.dir/build.make CMakeFiles/encryption.dir/encryption.c.s
 .PHONY : encryption.c.s
 
+image_analysis.o: image_analysis.c.o
+.PHONY : image_analysis.o
+
+# target to build an object file
+image_analysis.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/image_analysis.dir/build.make CMakeFiles/image_analysis.dir/image_analysis.c.o
+.PHONY : image_analysis.c.o
+
+image_analysis.i: image_analysis.c.i
+.PHONY : image_analysis.i
+
+# target to preprocess a source file
+image_analysis.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/image_analysis.dir/build.make CMakeFiles/image_analysis.dir/image_analysis.c.i
+.PHONY : image_analysis.c.i
+
+image_analysis.s: image_analysis.c.s
+.PHONY : image_analysis.s
+
+# target to generate assembly for a file
+image_analysis.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/image_analysis.dir/build.make CMakeFiles/image_analysis.dir/image_analysis.c.s
+.PHONY : image_analysis.c.s
+
 main.o: main.c.o
 .PHONY : main.o
 
@@ -237,6 +274,7 @@ help:
 	@echo "... rebuild_cache"
 	@echo "... embedding"
 	@echo "... encryption"
+	@echo "... image_analysis"
 	@echo "... main"
 	@echo "... embedding.o"
 	@echo "... embedding.i"
@@ -244,6 +282,9 @@ help:
 	@echo "... encryption.o"
 	@echo "... encryption.i"
 	@echo "... encryption.s"
+	@echo "... image_analysis.o"
+	@echo "... image_analysis.i"
+	@echo "... image_analysis.s"
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"
