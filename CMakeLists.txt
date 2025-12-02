@@ -5,10 +5,6 @@ project(SteganographyTool_Stage2 LANGUAGES C)
 set(CMAKE_C_STANDARD 11)
 set(CMAKE_C_STANDARD_REQUIRED ON)
 
-# Add math library flag for Linux/Unix
-if(UNIX AND NOT APPLE)
-    set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -lm")
-endif()
 
 # Create static libraries
 add_library(embedding STATIC
@@ -38,7 +34,6 @@ target_link_libraries(main PRIVATE
     image_analysis
     m
 )
-
 # Include current directory for headers
 target_include_directories(main PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}

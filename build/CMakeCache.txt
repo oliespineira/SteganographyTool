@@ -214,15 +214,6 @@ CMAKE_TAPI:FILEPATH=/Library/Developer/CommandLineTools/usr/bin/tapi
 CMAKE_VERBOSE_MAKEFILE:BOOL=FALSE
 
 //Value Computed by CMake
-SteganographyTool_BINARY_DIR:STATIC=/Users/oliviaespineiraflores/Desktop/FinalSteg/build
-
-//Value Computed by CMake
-SteganographyTool_IS_TOP_LEVEL:STATIC=ON
-
-//Value Computed by CMake
-SteganographyTool_SOURCE_DIR:STATIC=/Users/oliviaespineiraflores/Desktop/FinalSteg
-
-//Value Computed by CMake
 SteganographyTool_Stage2_BINARY_DIR:STATIC=/Users/oliviaespineiraflores/Desktop/FinalSteg/build
 
 //Value Computed by CMake
