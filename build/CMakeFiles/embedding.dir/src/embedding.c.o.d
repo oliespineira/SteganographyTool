@@ -1,6 +1,6 @@
 CMakeFiles/embedding.dir/src/embedding.c.o: \
   /Users/oliviaespineiraflores/Desktop/FinalSteg/src/embedding.c \
-  /Users/oliviaespineiraflores/Desktop/FinalSteg/include/embedding.h \
+  /Users/oliviaespineiraflores/Desktop/FinalSteg/lib/embedding.h \
   /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stdint.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdint.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_int8_t.h \

@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/Users/oliviaespineiraflores/Desktop/FinalSteg/image_analysis.c" "CMakeFiles/image_analysis.dir/image_analysis.c.o" "gcc" "CMakeFiles/image_analysis.dir/image_analysis.c.o.d"
+  "/Users/oliviaespineiraflores/Desktop/FinalSteg/src/image_analysis.c" "CMakeFiles/image_analysis.dir/src/image_analysis.c.o" "gcc" "CMakeFiles/image_analysis.dir/src/image_analysis.c.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

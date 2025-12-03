@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "CMakeFiles/encryption.dir/encryption.c.o"
-  "CMakeFiles/encryption.dir/encryption.c.o.d"
+  "CMakeFiles/encryption.dir/src/encryption.c.o"
+  "CMakeFiles/encryption.dir/src/encryption.c.o.d"
   "libencryption.a"
   "libencryption.pdb"
 )

@@ -168,101 +168,101 @@ main/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/build
 .PHONY : main/fast
 
-embedding.o: embedding.c.o
-.PHONY : embedding.o
+src/embedding.o: src/embedding.c.o
+.PHONY : src/embedding.o
 
 # target to build an object file
-embedding.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/embedding.dir/build.make CMakeFiles/embedding.dir/embedding.c.o
-.PHONY : embedding.c.o
+src/embedding.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/embedding.dir/build.make CMakeFiles/embedding.dir/src/embedding.c.o
+.PHONY : src/embedding.c.o
 
-embedding.i: embedding.c.i
-.PHONY : embedding.i
+src/embedding.i: src/embedding.c.i
+.PHONY : src/embedding.i
 
 # target to preprocess a source file
-embedding.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/embedding.dir/build.make CMakeFiles/embedding.dir/embedding.c.i
-.PHONY : embedding.c.i
+src/embedding.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/embedding.dir/build.make CMakeFiles/embedding.dir/src/embedding.c.i
+.PHONY : src/embedding.c.i
 
-embedding.s: embedding.c.s
-.PHONY : embedding.s
+src/embedding.s: src/embedding.c.s
+.PHONY : src/embedding.s
 
 # target to generate assembly for a file
-embedding.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/embedding.dir/build.make CMakeFiles/embedding.dir/embedding.c.s
-.PHONY : embedding.c.s
+src/embedding.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/embedding.dir/build.make CMakeFiles/embedding.dir/src/embedding.c.s
+.PHONY : src/embedding.c.s
 
-encryption.o: encryption.c.o
-.PHONY : encryption.o
+src/encryption.o: src/encryption.c.o
+.PHONY : src/encryption.o
 
 # target to build an object file
-encryption.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/encryption.dir/build.make CMakeFiles/encryption.dir/encryption.c.o
-.PHONY : encryption.c.o
+src/encryption.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/encryption.dir/build.make CMakeFiles/encryption.dir/src/encryption.c.o
+.PHONY : src/encryption.c.o
 
-encryption.i: encryption.c.i
-.PHONY : encryption.i
+src/encryption.i: src/encryption.c.i
+.PHONY : src/encryption.i
 
 # target to preprocess a source file
-encryption.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/encryption.dir/build.make CMakeFiles/encryption.dir/encryption.c.i
-.PHONY : encryption.c.i
+src/encryption.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/encryption.dir/build.make CMakeFiles/encryption.dir/src/encryption.c.i
+.PHONY : src/encryption.c.i
 
-encryption.s: encryption.c.s
-.PHONY : encryption.s
+src/encryption.s: src/encryption.c.s
+.PHONY : src/encryption.s
 
 # target to generate assembly for a file
-encryption.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/encryption.dir/build.make CMakeFiles/encryption.dir/encryption.c.s
-.PHONY : encryption.c.s
+src/encryption.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/encryption.dir/build.make CMakeFiles/encryption.dir/src/encryption.c.s
+.PHONY : src/encryption.c.s
 
-image_analysis.o: image_analysis.c.o
-.PHONY : image_analysis.o
+src/image_analysis.o: src/image_analysis.c.o
+.PHONY : src/image_analysis.o
 
 # target to build an object file
-image_analysis.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/image_analysis.dir/build.make CMakeFiles/image_analysis.dir/image_analysis.c.o
-.PHONY : image_analysis.c.o
+src/image_analysis.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/image_analysis.dir/build.make CMakeFiles/image_analysis.dir/src/image_analysis.c.o
+.PHONY : src/image_analysis.c.o
 
-image_analysis.i: image_analysis.c.i
-.PHONY : image_analysis.i
+src/image_analysis.i: src/image_analysis.c.i
+.PHONY : src/image_analysis.i
 
 # target to preprocess a source file
-image_analysis.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/image_analysis.dir/build.make CMakeFiles/image_analysis.dir/image_analysis.c.i
-.PHONY : image_analysis.c.i
+src/image_analysis.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/image_analysis.dir/build.make CMakeFiles/image_analysis.dir/src/image_analysis.c.i
+.PHONY : src/image_analysis.c.i
 
-image_analysis.s: image_analysis.c.s
-.PHONY : image_analysis.s
+src/image_analysis.s: src/image_analysis.c.s
+.PHONY : src/image_analysis.s
 
 # target to generate assembly for a file
-image_analysis.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/image_analysis.dir/build.make CMakeFiles/image_analysis.dir/image_analysis.c.s
-.PHONY : image_analysis.c.s
+src/image_analysis.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/image_analysis.dir/build.make CMakeFiles/image_analysis.dir/src/image_analysis.c.s
+.PHONY : src/image_analysis.c.s
 
-main.o: main.c.o
-.PHONY : main.o
+src/main.o: src/main.c.o
+.PHONY : src/main.o
 
 # target to build an object file
-main.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/main.c.o
-.PHONY : main.c.o
+src/main.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/main.c.o
+.PHONY : src/main.c.o
 
-main.i: main.c.i
-.PHONY : main.i
+src/main.i: src/main.c.i
+.PHONY : src/main.i
 
 # target to preprocess a source file
-main.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/main.c.i
-.PHONY : main.c.i
+src/main.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/main.c.i
+.PHONY : src/main.c.i
 
-main.s: main.c.s
-.PHONY : main.s
+src/main.s: src/main.c.s
+.PHONY : src/main.s
 
 # target to generate assembly for a file
-main.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/main.c.s
-.PHONY : main.c.s
+src/main.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/main.c.s
+.PHONY : src/main.c.s
 
 # Help Target
 help:
@@ -276,18 +276,18 @@ help:
 	@echo "... encryption"
 	@echo "... image_analysis"
 	@echo "... main"
-	@echo "... embedding.o"
-	@echo "... embedding.i"
-	@echo "... embedding.s"
-	@echo "... encryption.o"
-	@echo "... encryption.i"
-	@echo "... encryption.s"
-	@echo "... image_analysis.o"
-	@echo "... image_analysis.i"
-	@echo "... image_analysis.s"
-	@echo "... main.o"
-	@echo "... main.i"
-	@echo "... main.s"
+	@echo "... src/embedding.o"
+	@echo "... src/embedding.i"
+	@echo "... src/embedding.s"
+	@echo "... src/encryption.o"
+	@echo "... src/encryption.i"
+	@echo "... src/encryption.s"
+	@echo "... src/image_analysis.o"
+	@echo "... src/image_analysis.i"
+	@echo "... src/image_analysis.s"
+	@echo "... src/main.o"
+	@echo "... src/main.i"
+	@echo "... src/main.s"
 .PHONY : help
 
 

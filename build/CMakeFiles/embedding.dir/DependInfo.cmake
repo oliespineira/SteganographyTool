@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/Users/oliviaespineiraflores/Desktop/FinalSteg/embedding.c" "CMakeFiles/embedding.dir/embedding.c.o" "gcc" "CMakeFiles/embedding.dir/embedding.c.o.d"
+  "/Users/oliviaespineiraflores/Desktop/FinalSteg/src/embedding.c" "CMakeFiles/embedding.dir/src/embedding.c.o" "gcc" "CMakeFiles/embedding.dir/src/embedding.c.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

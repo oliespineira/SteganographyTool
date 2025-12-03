@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "CMakeFiles/embedding.dir/embedding.c.o"
-  "CMakeFiles/embedding.dir/embedding.c.o.d"
+  "CMakeFiles/embedding.dir/src/embedding.c.o"
+  "CMakeFiles/embedding.dir/src/embedding.c.o.d"
   "libembedding.a"
   "libembedding.pdb"
 )

@@ -72,28 +72,28 @@ include CMakeFiles/encryption.dir/flags.make
 CMakeFiles/encryption.dir/codegen:
 .PHONY : CMakeFiles/encryption.dir/codegen
 
-CMakeFiles/encryption.dir/encryption.c.o: CMakeFiles/encryption.dir/flags.make
-CMakeFiles/encryption.dir/encryption.c.o: /Users/oliviaespineiraflores/Desktop/FinalSteg/encryption.c
-CMakeFiles/encryption.dir/encryption.c.o: CMakeFiles/encryption.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/oliviaespineiraflores/Desktop/FinalSteg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/encryption.dir/encryption.c.o"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/encryption.dir/encryption.c.o -MF CMakeFiles/encryption.dir/encryption.c.o.d -o CMakeFiles/encryption.dir/encryption.c.o -c /Users/oliviaespineiraflores/Desktop/FinalSteg/encryption.c
+CMakeFiles/encryption.dir/src/encryption.c.o: CMakeFiles/encryption.dir/flags.make
+CMakeFiles/encryption.dir/src/encryption.c.o: /Users/oliviaespineiraflores/Desktop/FinalSteg/src/encryption.c
+CMakeFiles/encryption.dir/src/encryption.c.o: CMakeFiles/encryption.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/oliviaespineiraflores/Desktop/FinalSteg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/encryption.dir/src/encryption.c.o"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/encryption.dir/src/encryption.c.o -MF CMakeFiles/encryption.dir/src/encryption.c.o.d -o CMakeFiles/encryption.dir/src/encryption.c.o -c /Users/oliviaespineiraflores/Desktop/FinalSteg/src/encryption.c
 
-CMakeFiles/encryption.dir/encryption.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/encryption.dir/encryption.c.i"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/oliviaespineiraflores/Desktop/FinalSteg/encryption.c > CMakeFiles/encryption.dir/encryption.c.i
+CMakeFiles/encryption.dir/src/encryption.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/encryption.dir/src/encryption.c.i"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/oliviaespineiraflores/Desktop/FinalSteg/src/encryption.c > CMakeFiles/encryption.dir/src/encryption.c.i
 
-CMakeFiles/encryption.dir/encryption.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/encryption.dir/encryption.c.s"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/oliviaespineiraflores/Desktop/FinalSteg/encryption.c -o CMakeFiles/encryption.dir/encryption.c.s
+CMakeFiles/encryption.dir/src/encryption.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/encryption.dir/src/encryption.c.s"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/oliviaespineiraflores/Desktop/FinalSteg/src/encryption.c -o CMakeFiles/encryption.dir/src/encryption.c.s
 
 # Object files for target encryption
 encryption_OBJECTS = \
-"CMakeFiles/encryption.dir/encryption.c.o"
+"CMakeFiles/encryption.dir/src/encryption.c.o"
 
 # External object files for target encryption
 encryption_EXTERNAL_OBJECTS =
 
-libencryption.a: CMakeFiles/encryption.dir/encryption.c.o
+libencryption.a: CMakeFiles/encryption.dir/src/encryption.c.o
 libencryption.a: CMakeFiles/encryption.dir/build.make
 libencryption.a: CMakeFiles/encryption.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/oliviaespineiraflores/Desktop/FinalSteg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking C static library libencryption.a"

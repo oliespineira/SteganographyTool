@@ -1,40 +1,54 @@
 cmake_minimum_required(VERSION 3.20)
 
-project(SteganographyTool_Stage2 LANGUAGES C)
+project(SteganographyTool LANGUAGES C)
 
 set(CMAKE_C_STANDARD 11)
 set(CMAKE_C_STANDARD_REQUIRED ON)
 
-
-# Create static libraries
 add_library(embedding STATIC
-    embedding.c
+    src/embedding.c
 )
 
 add_library(encryption STATIC
-    encryption.c
+    src/encryption.c
 )
 
 add_library(image_analysis STATIC
-    image_analysis.c
+    src/image_analysis.c
 )
 
-# Link math library to image_analysis (for sqrt, etc.)
+
 target_link_libraries(image_analysis PRIVATE m)
 
-# Create main executable
+
 add_executable(main
-    main.c
+    src/main.c
 )
 
-# Link all libraries to main
 target_link_libraries(main PRIVATE
     embedding
     encryption
     image_analysis
     m
 )
-# Include current directory for headers
+
+
+target_include_directories(embedding PUBLIC
+    ${CMAKE_CURRENT_SOURCE_DIR}/lib
+    ${CMAKE_CURRENT_SOURCE_DIR}/external
+)
+
+target_include_directories(encryption PUBLIC
+    ${CMAKE_CURRENT_SOURCE_DIR}/lib
+    ${CMAKE_CURRENT_SOURCE_DIR}/external
+)
+
+target_include_directories(image_analysis PUBLIC
+    ${CMAKE_CURRENT_SOURCE_DIR}/lib
+    ${CMAKE_CURRENT_SOURCE_DIR}/external
+)
+
 target_include_directories(main PRIVATE
-    ${CMAKE_CURRENT_SOURCE_DIR}
+    ${CMAKE_CURRENT_SOURCE_DIR}/lib
+    ${CMAKE_CURRENT_SOURCE_DIR}/external
 )

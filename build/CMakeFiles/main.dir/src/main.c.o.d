@@ -1,6 +1,6 @@
 CMakeFiles/main.dir/src/main.c.o: \
   /Users/oliviaespineiraflores/Desktop/FinalSteg/src/main.c \
-  /Users/oliviaespineiraflores/Desktop/FinalSteg/third_party/stb_image.h \
+  /Users/oliviaespineiraflores/Desktop/FinalSteg/external/stb_image.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdio.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_bounds.h \
@@ -120,7 +120,7 @@ CMakeFiles/main.dir/src/main.c.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/assert.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_assert.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_static_assert.h \
-  /Users/oliviaespineiraflores/Desktop/FinalSteg/third_party/stb_image_write.h \
+  /Users/oliviaespineiraflores/Desktop/FinalSteg/external/stb_image_write.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/pthread.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/pthread/sched.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/pthread/pthread_impl.h \
@@ -172,6 +172,7 @@ CMakeFiles/main.dir/src/main.c.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_fsfilcnt_t.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/dirent.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/dirent.h \
-  /Users/oliviaespineiraflores/Desktop/FinalSteg/include/encryption.h \
-  /Users/oliviaespineiraflores/Desktop/FinalSteg/include/image_analysis.h \
-  /Users/oliviaespineiraflores/Desktop/FinalSteg/include/embedding.h
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/strings.h \
+  /Users/oliviaespineiraflores/Desktop/FinalSteg/lib/encryption.h \
+  /Users/oliviaespineiraflores/Desktop/FinalSteg/lib/image_analysis.h \
+  /Users/oliviaespineiraflores/Desktop/FinalSteg/lib/embedding.h

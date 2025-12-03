@@ -1,2 +1,2 @@
-/usr/bin/ar qc libencryption.a CMakeFiles/encryption.dir/encryption.c.o
+/usr/bin/ar qc libencryption.a CMakeFiles/encryption.dir/src/encryption.c.o
 /usr/bin/ranlib libencryption.a

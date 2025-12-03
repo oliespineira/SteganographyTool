@@ -72,28 +72,28 @@ include CMakeFiles/embedding.dir/flags.make
 CMakeFiles/embedding.dir/codegen:
 .PHONY : CMakeFiles/embedding.dir/codegen
 
-CMakeFiles/embedding.dir/embedding.c.o: CMakeFiles/embedding.dir/flags.make
-CMakeFiles/embedding.dir/embedding.c.o: /Users/oliviaespineiraflores/Desktop/FinalSteg/embedding.c
-CMakeFiles/embedding.dir/embedding.c.o: CMakeFiles/embedding.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/oliviaespineiraflores/Desktop/FinalSteg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/embedding.dir/embedding.c.o"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/embedding.dir/embedding.c.o -MF CMakeFiles/embedding.dir/embedding.c.o.d -o CMakeFiles/embedding.dir/embedding.c.o -c /Users/oliviaespineiraflores/Desktop/FinalSteg/embedding.c
+CMakeFiles/embedding.dir/src/embedding.c.o: CMakeFiles/embedding.dir/flags.make
+CMakeFiles/embedding.dir/src/embedding.c.o: /Users/oliviaespineiraflores/Desktop/FinalSteg/src/embedding.c
+CMakeFiles/embedding.dir/src/embedding.c.o: CMakeFiles/embedding.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/oliviaespineiraflores/Desktop/FinalSteg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/embedding.dir/src/embedding.c.o"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/embedding.dir/src/embedding.c.o -MF CMakeFiles/embedding.dir/src/embedding.c.o.d -o CMakeFiles/embedding.dir/src/embedding.c.o -c /Users/oliviaespineiraflores/Desktop/FinalSteg/src/embedding.c
 
-CMakeFiles/embedding.dir/embedding.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/embedding.dir/embedding.c.i"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/oliviaespineiraflores/Desktop/FinalSteg/embedding.c > CMakeFiles/embedding.dir/embedding.c.i
+CMakeFiles/embedding.dir/src/embedding.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/embedding.dir/src/embedding.c.i"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/oliviaespineiraflores/Desktop/FinalSteg/src/embedding.c > CMakeFiles/embedding.dir/src/embedding.c.i
 
-CMakeFiles/embedding.dir/embedding.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/embedding.dir/embedding.c.s"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/oliviaespineiraflores/Desktop/FinalSteg/embedding.c -o CMakeFiles/embedding.dir/embedding.c.s
+CMakeFiles/embedding.dir/src/embedding.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/embedding.dir/src/embedding.c.s"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/oliviaespineiraflores/Desktop/FinalSteg/src/embedding.c -o CMakeFiles/embedding.dir/src/embedding.c.s
 
 # Object files for target embedding
 embedding_OBJECTS = \
-"CMakeFiles/embedding.dir/embedding.c.o"
+"CMakeFiles/embedding.dir/src/embedding.c.o"
 
 # External object files for target embedding
 embedding_EXTERNAL_OBJECTS =
 
-libembedding.a: CMakeFiles/embedding.dir/embedding.c.o
+libembedding.a: CMakeFiles/embedding.dir/src/embedding.c.o
 libembedding.a: CMakeFiles/embedding.dir/build.make
 libembedding.a: CMakeFiles/embedding.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/oliviaespineiraflores/Desktop/FinalSteg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking C static library libembedding.a"

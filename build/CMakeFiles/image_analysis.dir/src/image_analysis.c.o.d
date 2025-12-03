@@ -1,6 +1,6 @@
 CMakeFiles/image_analysis.dir/src/image_analysis.c.o: \
   /Users/oliviaespineiraflores/Desktop/FinalSteg/src/image_analysis.c \
-  /Users/oliviaespineiraflores/Desktop/FinalSteg/include/image_analysis.h \
+  /Users/oliviaespineiraflores/Desktop/FinalSteg/lib/image_analysis.h \
   /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stdint.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdint.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_int8_t.h \

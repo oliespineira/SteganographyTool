@@ -72,28 +72,28 @@ include CMakeFiles/image_analysis.dir/flags.make
 CMakeFiles/image_analysis.dir/codegen:
 .PHONY : CMakeFiles/image_analysis.dir/codegen
 
-CMakeFiles/image_analysis.dir/image_analysis.c.o: CMakeFiles/image_analysis.dir/flags.make
-CMakeFiles/image_analysis.dir/image_analysis.c.o: /Users/oliviaespineiraflores/Desktop/FinalSteg/image_analysis.c
-CMakeFiles/image_analysis.dir/image_analysis.c.o: CMakeFiles/image_analysis.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/oliviaespineiraflores/Desktop/FinalSteg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/image_analysis.dir/image_analysis.c.o"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/image_analysis.dir/image_analysis.c.o -MF CMakeFiles/image_analysis.dir/image_analysis.c.o.d -o CMakeFiles/image_analysis.dir/image_analysis.c.o -c /Users/oliviaespineiraflores/Desktop/FinalSteg/image_analysis.c
+CMakeFiles/image_analysis.dir/src/image_analysis.c.o: CMakeFiles/image_analysis.dir/flags.make
+CMakeFiles/image_analysis.dir/src/image_analysis.c.o: /Users/oliviaespineiraflores/Desktop/FinalSteg/src/image_analysis.c
+CMakeFiles/image_analysis.dir/src/image_analysis.c.o: CMakeFiles/image_analysis.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/oliviaespineiraflores/Desktop/FinalSteg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/image_analysis.dir/src/image_analysis.c.o"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/image_analysis.dir/src/image_analysis.c.o -MF CMakeFiles/image_analysis.dir/src/image_analysis.c.o.d -o CMakeFiles/image_analysis.dir/src/image_analysis.c.o -c /Users/oliviaespineiraflores/Desktop/FinalSteg/src/image_analysis.c
 
-CMakeFiles/image_analysis.dir/image_analysis.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/image_analysis.dir/image_analysis.c.i"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/oliviaespineiraflores/Desktop/FinalSteg/image_analysis.c > CMakeFiles/image_analysis.dir/image_analysis.c.i
+CMakeFiles/image_analysis.dir/src/image_analysis.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/image_analysis.dir/src/image_analysis.c.i"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/oliviaespineiraflores/Desktop/FinalSteg/src/image_analysis.c > CMakeFiles/image_analysis.dir/src/image_analysis.c.i
 
-CMakeFiles/image_analysis.dir/image_analysis.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/image_analysis.dir/image_analysis.c.s"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/oliviaespineiraflores/Desktop/FinalSteg/image_analysis.c -o CMakeFiles/image_analysis.dir/image_analysis.c.s
+CMakeFiles/image_analysis.dir/src/image_analysis.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/image_analysis.dir/src/image_analysis.c.s"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/oliviaespineiraflores/Desktop/FinalSteg/src/image_analysis.c -o CMakeFiles/image_analysis.dir/src/image_analysis.c.s
 
 # Object files for target image_analysis
 image_analysis_OBJECTS = \
-"CMakeFiles/image_analysis.dir/image_analysis.c.o"
+"CMakeFiles/image_analysis.dir/src/image_analysis.c.o"
 
 # External object files for target image_analysis
 image_analysis_EXTERNAL_OBJECTS =
 
-libimage_analysis.a: CMakeFiles/image_analysis.dir/image_analysis.c.o
+libimage_analysis.a: CMakeFiles/image_analysis.dir/src/image_analysis.c.o
 libimage_analysis.a: CMakeFiles/image_analysis.dir/build.make
 libimage_analysis.a: CMakeFiles/image_analysis.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/oliviaespineiraflores/Desktop/FinalSteg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking C static library libimage_analysis.a"

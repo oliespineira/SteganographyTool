@@ -1,6 +1,6 @@
 CMakeFiles/encryption.dir/src/encryption.c.o: \
   /Users/oliviaespineiraflores/Desktop/FinalSteg/src/encryption.c \
-  /Users/oliviaespineiraflores/Desktop/FinalSteg/include/encryption.h \
+  /Users/oliviaespineiraflores/Desktop/FinalSteg/lib/encryption.h \
   /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stdint.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdint.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_int8_t.h \

@@ -1,2 +1,2 @@
-/usr/bin/ar qc libimage_analysis.a CMakeFiles/image_analysis.dir/image_analysis.c.o
+/usr/bin/ar qc libimage_analysis.a CMakeFiles/image_analysis.dir/src/image_analysis.c.o
 /usr/bin/ranlib libimage_analysis.a
